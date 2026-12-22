@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+*.log
+build/
+dist/
+*.exe
+
+# Videos y fondo propios: no se suben
+videos/
+imagenes/fondo.jpg
